@@ -1,24 +1,34 @@
-# Simple Invoice Generator
+# Invoice Generator
 
-A free invoice and receipt generator that runs entirely in your browser. Nothing is uploaded and there is no account to create.
+Free invoices and receipts that run entirely in your browser. No account, no upload, no subscription.
 
-## Features
+![Invoice Generator](docs/screenshot.png)
+
+**[Open Invoice Generator →](https://sowninteractive.github.io/invoicegenerator)**
+
+## What it does
+
 - Live preview that updates as you type
-- Line items you can add, delete and reorder, with automatic subtotal, tax, discount and total
-- Invoice and Receipt modes (receipts get a "PAID" stamp)
-- Three themes: Minimal, Dark accent and Executive
+- Add, delete and reorder line items with automatic subtotal, tax, discount and total
+- Invoice and receipt modes; receipts get a PAID stamp
+- Three themes: Minimal, Dark accent, Executive
 - One-click PDF download
-- Saved client profiles and reusable templates or drafts
-- Export and import your data as a `.json` backup
-- 17 currencies, plus light and dark mode
-
-## Use it
-https://sowninteractive.github.io/invoicegenerator/
-
-Or run it locally by downloading the project and then Open `index.html` in a browser.
+- Saved client profiles and reusable drafts
+- JSON export and import for backups
+- 17 currencies, light and dark mode
 
 ## Privacy
-All data is stored in your browser's localStorage and never leaves your device. Export a backup now and then, because clearing site data erases it.
+
+All data stays in your browser's localStorage. Export a backup now and then, because clearing site data erases it.
 
 ## Built with
+
 Vanilla JavaScript, html2pdf.js and Lucide icons.
+
+## Run locally
+
+Download the repo and open `index.html`.
+
+## License
+
+MIT.
